@@ -1,27 +1,21 @@
 
 apiVersion: apps/v1
 kind: Deployment
-
 metadata:
-  name: needify-deployment
-
+  name: web6226002
 spec:
-  replicas: 2
-
+  replicas: 3
   selector:
     matchLabels:
-      app: needify
-
+      app: web6226002
   template:
     metadata:
       labels:
-        app: needify
-
+        app: web6226002
     spec:
       containers:
-        - name: needify-container
-          image: k8s-lab-bsit62s26s002:v1
+        - name: web
+          image: myweb:1.0
           imagePullPolicy: IfNotPresent
-
           ports:
             - containerPort: 80

@@ -1,5 +1,4 @@
-
-name: Docker Build
+name: Build Docker Image
 
 on:
   push:
@@ -15,5 +14,5 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Build Docker image
-        run: docker build -t k8s-lab-bsit62s26s002:v1 .
+      - name: Build Docker Image
+        run: docker build -t myweb:1.0 .
